@@ -12,3 +12,5 @@ This is a page to add small edits to do as you think of them, but they don't war
 * prix de vente conseillé
 
 # Entries to add or fix in taxonomies
+## Categories
+en:Coronation Chicken
