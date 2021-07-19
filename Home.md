@@ -16,6 +16,6 @@ Welcome to the openfoodfacts-server wiki!
 * Baby milk detection: https://github.com/openfoodfacts/openfoodfacts-server/blob/8cc89f7897f673b7d0546993b433b7ef347df6d0/lib/ProductOpener/DataQualityFood.pm#L405
 * Mixed ingredient list detection: https://github.com/openfoodfacts/openfoodfacts-server/blob/8cc89f7897f673b7d0546993b433b7ef347df6d0/lib/ProductOpener/DataQualityFood.pm#L761
 * Organic detection: https://github.com/openfoodfacts/openfoodfacts-server/blob/8cc89f7897f673b7d0546993b433b7ef347df6d0/lib/ProductOpener/DataQualityFood.pm#L905
-
+* Ingredient parsing suffixes https://github.com/openfoodfacts/openfoodfacts-server/issues/3617#issuecomment-643627106
 ### Candidates for templatization
 * https://github.com/openfoodfacts/openfoodfacts-server/blob/2bbf140acdca42311029971968a8fd05a3f11fb4/lib/ProductOpener/Users.pm#L207
