@@ -14,3 +14,15 @@ This is a page to add small edits to do as you think of them, but they don't war
 # Entries to add or fix in taxonomies
 ## Categories
 en:Coronation Chicken
+
+Calzones au jambon
+
+Calzones au poulet
+
+Calzones sans gluten
+
+Calzones jambon fromage
+
+Calzones au fromage
+
+Calzones peperoni
